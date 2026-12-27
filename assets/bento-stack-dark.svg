@@ -1,0 +1,69 @@
+<svg width="900" height="292" viewBox="0 0 900 292" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technology Stack Bento Grid">
+  <style>
+    .sans { font-family: 'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes softPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    .p1 { animation: softPulse 3.0s ease-in-out infinite 0.0s; }
+    .p2 { animation: softPulse 3.0s ease-in-out infinite 0.75s; }
+    .p3 { animation: softPulse 3.0s ease-in-out infinite 1.5s; }
+    .p4 { animation: softPulse 3.0s ease-in-out infinite 2.25s; }
+  </style>
+
+  <!-- Card 1: Languages (Google Blue) -->
+  <g transform="translate(2, 2)">
+    <rect width="440" height="136" rx="20" fill="#0D1117" stroke="#30363D" stroke-width="1.4"/>
+    <circle class="p1" cx="28" cy="30" r="5" fill="#8AB4F8"/>
+    <text x="42" y="34.5" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Languages</text>
+    <text x="418" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">01 / CORE</text>
+    <line x1="22" y1="48" x2="418" y2="48" stroke="#262C36" stroke-width="1"/>
+    <g transform="translate(22, 62)"><rect width="89" height="28" rx="14" fill="#172B4D" stroke="#8AB4F8" stroke-opacity="0.28" stroke-width="1"/><text x="44.5" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#A8C7FA">JavaScript</text></g>
+    <g transform="translate(119, 62)"><rect width="89" height="28" rx="14" fill="#172B4D" stroke="#8AB4F8" stroke-opacity="0.28" stroke-width="1"/><text x="44.5" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#A8C7FA">TypeScript</text></g>
+    <text x="22" y="114" class="sans" font-size="11.5" fill="#8B949E">Strict typing &amp; modern ECMAScript across client and server.</text>
+  </g>
+
+  <!-- Card 2: Frontend (Google Red) -->
+  <g transform="translate(458, 2)">
+    <rect width="440" height="136" rx="20" fill="#0D1117" stroke="#30363D" stroke-width="1.4"/>
+    <circle class="p2" cx="28" cy="30" r="5" fill="#F28B82"/>
+    <text x="42" y="34.5" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Frontend</text>
+    <text x="418" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">02 / INTERFACE</text>
+    <line x1="22" y1="48" x2="418" y2="48" stroke="#262C36" stroke-width="1"/>
+    <g transform="translate(22, 62)"><rect width="54" height="28" rx="14" fill="#3C1E1E" stroke="#F28B82" stroke-opacity="0.28" stroke-width="1"/><text x="27.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#F6AEA9">React</text></g>
+    <g transform="translate(84, 62)"><rect width="68" height="28" rx="14" fill="#3C1E1E" stroke="#F28B82" stroke-opacity="0.28" stroke-width="1"/><text x="34.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#F6AEA9">Next.js</text></g>
+    <g transform="translate(160, 62)"><rect width="102" height="28" rx="14" fill="#3C1E1E" stroke="#F28B82" stroke-opacity="0.28" stroke-width="1"/><text x="51.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#F6AEA9">Tailwind CSS</text></g>
+    <g transform="translate(270, 62)"><rect width="54" height="28" rx="14" fill="#3C1E1E" stroke="#F28B82" stroke-opacity="0.28" stroke-width="1"/><text x="27.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#F6AEA9">HTML5</text></g>
+    <g transform="translate(332, 62)"><rect width="54" height="28" rx="14" fill="#3C1E1E" stroke="#F28B82" stroke-opacity="0.28" stroke-width="1"/><text x="27.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#F6AEA9">CSS3</text></g>
+    <text x="22" y="114" class="sans" font-size="11.5" fill="#8B949E">Responsive interfaces &amp; component-driven design systems.</text>
+  </g>
+
+  <!-- Card 3: Backend (Google Green) -->
+  <g transform="translate(2, 154)">
+    <rect width="440" height="136" rx="20" fill="#0D1117" stroke="#30363D" stroke-width="1.4"/>
+    <circle class="p3" cx="28" cy="30" r="5" fill="#81C995"/>
+    <text x="42" y="34.5" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Backend</text>
+    <text x="418" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">03 / SERVICES</text>
+    <line x1="22" y1="48" x2="418" y2="48" stroke="#262C36" stroke-width="1"/>
+    <g transform="translate(22, 62)"><rect width="68" height="28" rx="14" fill="#153222" stroke="#81C995" stroke-opacity="0.28" stroke-width="1"/><text x="34.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#A8DAB5">Node.js</text></g>
+    <g transform="translate(98, 62)"><rect width="89" height="28" rx="14" fill="#153222" stroke="#81C995" stroke-opacity="0.28" stroke-width="1"/><text x="44.5" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#A8DAB5">Express.js</text></g>
+    <g transform="translate(195, 62)"><rect width="75" height="28" rx="14" fill="#153222" stroke="#81C995" stroke-opacity="0.28" stroke-width="1"/><text x="37.5" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#A8DAB5">REST API</text></g>
+    <text x="22" y="114" class="sans" font-size="11.5" fill="#8B949E">Predictable API contracts &amp; maintainable service architecture.</text>
+  </g>
+
+  <!-- Card 4: Tools (Google Yellow) -->
+  <g transform="translate(458, 154)">
+    <rect width="440" height="136" rx="20" fill="#0D1117" stroke="#30363D" stroke-width="1.4"/>
+    <circle class="p4" cx="28" cy="30" r="5" fill="#FDD663"/>
+    <text x="42" y="34.5" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Tools &amp; Workflow</text>
+    <text x="418" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">04 / TOOLING</text>
+    <line x1="22" y1="48" x2="418" y2="48" stroke="#262C36" stroke-width="1"/>
+    <g transform="translate(22, 62)"><rect width="54" height="28" rx="14" fill="#3A2E14" stroke="#FDD663" stroke-opacity="0.28" stroke-width="1"/><text x="27.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FDE293">Git</text></g>
+    <g transform="translate(84, 62)"><rect width="61" height="28" rx="14" fill="#3A2E14" stroke="#FDD663" stroke-opacity="0.28" stroke-width="1"/><text x="30.5" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FDE293">GitHub</text></g>
+    <g transform="translate(153, 62)"><rect width="68" height="28" rx="14" fill="#3A2E14" stroke="#FDD663" stroke-opacity="0.28" stroke-width="1"/><text x="34.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FDE293">VS Code</text></g>
+    <g transform="translate(229, 62)"><rect width="68" height="28" rx="14" fill="#3A2E14" stroke="#FDD663" stroke-opacity="0.28" stroke-width="1"/><text x="34.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FDE293">Postman</text></g>
+    <g transform="translate(305, 62)"><rect width="54" height="28" rx="14" fill="#3A2E14" stroke="#FDD663" stroke-opacity="0.28" stroke-width="1"/><text x="27.0" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FDE293">Figma</text></g>
+    <text x="22" y="114" class="sans" font-size="11.5" fill="#8B949E">Version control, API verification &amp; UI prototyping.</text>
+  </g>
+</svg>

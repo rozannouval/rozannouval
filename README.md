@@ -1,23 +1,23 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;!-- Adaptive Google Material 3 Animated Hero (Light &amp; Dark Mode) --&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/hero-dark.svg&quot; /&gt;
-  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/hero-light.svg&quot; /&gt;
-  &lt;img alt=&quot;Rozan Nouval — Full Stack Developer&quot; src=&quot;./assets/hero-light.svg&quot; width=&quot;100%&quot; /&gt;
-&lt;/picture&gt;
+<!-- Adaptive Google Material 3 Animated Hero (Light & Dark Mode) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Rozan Nouval — Full Stack Developer" src="./assets/hero-light.svg" width="100%" />
+</picture>
 
 <br/>
 
-[Portfolio](https://www.google.com/search?q=https%3A%2F%2Frozannouval.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rozannouval.dev-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rozannouval.dev)
 &nbsp;
-[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Frozannouval)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rozannouval-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rozannouval)
 &nbsp;
-[](mailto:rozannouval@gmail.com)
+[![Email](https://img.shields.io/badge/Email-rozannouval@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rozannouval@gmail.com)
 &nbsp;
-[Followers](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval)
+[![Followers](https://img.shields.io/github/followers/rozannouval?style=for-the-badge&color=34A853&logo=github&logoColor=white&label=Followers)](https://github.com/rozannouval)
 
-&lt;/div&gt;
+</div>
 
 <br/>
 
@@ -35,13 +35,13 @@ I'm a **Full Stack Developer** based in Indonesia, focused on building performan
 
 ### Technology Stack
 
-&lt;div align=&quot;center&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/bento-stack-dark.svg&quot; /&gt;
-  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/bento-stack-light.svg&quot; /&gt;
-  &lt;img alt=&quot;Technology Stack Bento Grid&quot; src=&quot;./assets/bento-stack-light.svg&quot; width=&quot;100%&quot; /&gt;
-&lt;/picture&gt;
-&lt;/div&gt;
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-stack-light.svg" />
+  <img alt="Technology Stack Bento Grid" src="./assets/bento-stack-light.svg" width="100%" />
+</picture>
+</div>
 
 <br/>
 
@@ -49,20 +49,20 @@ I'm a **Full Stack Developer** based in Indonesia, focused on building performan
 
 > Click any action below to open a pre-filled GitHub Issue and submit it. A GitHub Action automatically updates this README in seconds.
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-[Endorse Frontend](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval%2Frozannouval%2Fissues%2Fnew%3Ftitle%3Dendorse%3Afrontend%26body%3DJust%2Bclick%2B%2522Submit%2Bnew%2Bissue%2522%2Bto%2Bendorse%2BFrontend%2BEngineering%21)
+[![Endorse Frontend](https://img.shields.io/badge/Endorse_Frontend-React_%2F_Next.js-4285F4?style=for-the-badge&logo=react&logoColor=white)](https://github.com/rozannouval/rozannouval/issues/new?title=endorse:frontend&body=Just+click+%22Submit+new+issue%22+to+endorse+Frontend+Engineering!)
 &nbsp;
-[Endorse Backend](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval%2Frozannouval%2Fissues%2Fnew%3Ftitle%3Dendorse%3Abackend%26body%3DJust%2Bclick%2B%2522Submit%2Bnew%2Bissue%2522%2Bto%2Bendorse%2BBackend%2BEngineering%21)
+[![Endorse Backend](https://img.shields.io/badge/Endorse_Backend-Node.js_%2F_API-34A853?style=for-the-badge&logo=node.js&logoColor=white)](https://github.com/rozannouval/rozannouval/issues/new?title=endorse:backend&body=Just+click+%22Submit+new+issue%22+to+endorse+Backend+Engineering!)
 &nbsp;
-[Endorse Architecture](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval%2Frozannouval%2Fissues%2Fnew%3Ftitle%3Dendorse%3Aarchitecture%26body%3DJust%2Bclick%2B%2522Submit%2Bnew%2Bissue%2522%2Bto%2Bendorse%2BSystem%2BDesign%21)
+[![Endorse Architecture](https://img.shields.io/badge/Endorse_Architecture-System_Design-FBBC04?style=for-the-badge&logo=diagramsdotnet&logoColor=202124)](https://github.com/rozannouval/rozannouval/issues/new?title=endorse:architecture&body=Just+click+%22Submit+new+issue%22+to+endorse+System+Design!)
 &nbsp;
-[Sign Guestbook](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval%2Frozannouval%2Fissues%2Fnew%3Ftitle%3Dguestbook%3AHello%2BRozan%21%26body%3DReplace%2Bthe%2Btitle%2Bafter%2B%2522guestbook%3A%2522%2Bwith%2Byour%2Bshort%2Bmessage%2B%28max%2B80%2Bchars%29%2Band%2Bsubmit%21)
+[![Sign Guestbook](https://img.shields.io/badge/Sign_Guestbook-Leave_a_Note-EA4335?style=for-the-badge&logo=googlemessages&logoColor=white)](https://github.com/rozannouval/rozannouval/issues/new?title=guestbook:Hello+Rozan!&body=Replace+the+title+after+%22guestbook:%22+with+your+short+message+(max+80+chars)+and+submit!)
 
-&lt;/div&gt;
+</div>
 
-&lt;!-- ENDORSEMENTS:START --&gt;
-&lt;div align=&quot;center&quot;&gt;
+<!-- ENDORSEMENTS:START -->
+<div align="center">
 
 | Skill Area | Community Endorsements |
 | :--- | :---: |
@@ -70,19 +70,19 @@ I'm a **Full Stack Developer** based in Indonesia, focused on building performan
 | **Backend & APIs** (Node.js, Express, REST) | `0` |
 | **System Design & Clean Architecture** | `0` |
 
-&lt;/div&gt;
-&lt;!-- ENDORSEMENTS:END --&gt;
+</div>
+<!-- ENDORSEMENTS:END -->
 
-&lt;!-- GUESTBOOK:START --&gt;
+<!-- GUESTBOOK:START -->
 | Visitor | Message | Date |
 | :--- | :--- | :--- |
-| [@rozannouval](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval) | Welcome! Click **Sign Guestbook** above to leave your mark. | 2026-12-28 |
-&lt;!-- GUESTBOOK:END --&gt;
+| [@rozannouval](https://github.com/rozannouval) | Welcome! Click **Sign Guestbook** above to leave your mark. | 2026-12-28 |
+<!-- GUESTBOOK:END -->
 
 <br/>
 
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;Engineering Principles&lt;/strong&gt; — Click to expand&lt;/summary&gt;
+<details>
+<summary><strong>Engineering Principles</strong> — Click to expand</summary>
 <br/>
 
 > *I approach every project with the same discipline — understand the problem deeply before writing a single line of code.*
@@ -94,52 +94,52 @@ I'm a **Full Stack Developer** based in Indonesia, focused on building performan
 | **Own the full lifecycle** | From API contracts to UI states — the full picture matters |
 | **Iterate with intent** | Ship early, gather signal, improve continuously |
 
-&lt;/details&gt;
+</details>
 
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;GitHub Telemetry &amp;amp; Contribution Activity&lt;/strong&gt; — Click to expand&lt;/summary&gt;
+<details>
+<summary><strong>GitHub Telemetry &amp; Contribution Activity</strong> — Click to expand</summary>
 <br/>
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api?username=rozannouval&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;hide_border=true&amp;bg_color=161B22&amp;title_color=8AB4F8&amp;icon_color=81C995&amp;text_color=C9D1D9&quot; /&gt;
-  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api?username=rozannouval&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;hide_border=true&amp;bg_color=F8F9FA&amp;title_color=1967D2&amp;icon_color=34A853&amp;text_color=3C4043&quot; /&gt;
-  &lt;img height=&quot;170&quot; alt=&quot;Rozan Nouval GitHub Stats&quot; src=&quot;https://github-readme-stats.vercel.app/api?username=rozannouval&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;hide_border=true&amp;bg_color=F8F9FA&amp;title_color=1967D2&amp;icon_color=34A853&amp;text_color=3C4043&quot; /&gt;
-&lt;/picture&gt;
-&amp;nbsp;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&amp;layout=compact&amp;hide_border=true&amp;bg_color=161B22&amp;title_color=8AB4F8&amp;text_color=C9D1D9&quot; /&gt;
-  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&amp;layout=compact&amp;hide_border=true&amp;bg_color=F8F9FA&amp;title_color=1967D2&amp;text_color=3C4043&quot; /&gt;
-  &lt;img height=&quot;170&quot; alt=&quot;Top Languages&quot; src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&amp;layout=compact&amp;hide_border=true&amp;bg_color=F8F9FA&amp;title_color=1967D2&amp;text_color=3C4043&quot; /&gt;
-&lt;/picture&gt;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rozannouval&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=161B22&title_color=8AB4F8&icon_color=81C995&text_color=C9D1D9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=rozannouval&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=F8F9FA&title_color=1967D2&icon_color=34A853&text_color=3C4043" />
+  <img height="170" alt="Rozan Nouval GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=rozannouval&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=F8F9FA&title_color=1967D2&icon_color=34A853&text_color=3C4043" />
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&layout=compact&hide_border=true&bg_color=161B22&title_color=8AB4F8&text_color=C9D1D9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&layout=compact&hide_border=true&bg_color=F8F9FA&title_color=1967D2&text_color=3C4043" />
+  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&layout=compact&hide_border=true&bg_color=F8F9FA&title_color=1967D2&text_color=3C4043" />
+</picture>
 
 <br/>
 
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://streak-stats.demolab.com?user=rozannouval&amp;hide_border=true&amp;background=161B22&amp;ring=8AB4F8&amp;fire=F28B82&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=8AB4F8&amp;sideLabels=8B949E&amp;dates=8B949E&quot; /&gt;
-  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://streak-stats.demolab.com?user=rozannouval&amp;hide_border=true&amp;background=F8F9FA&amp;ring=4285F4&amp;fire=EA4335&amp;currStreakNum=202124&amp;sideNums=202124&amp;currStreakLabel=1967D2&amp;sideLabels=5F6368&amp;dates=5F6368&quot; /&gt;
-  &lt;img alt=&quot;GitHub Streak&quot; src=&quot;https://streak-stats.demolab.com?user=rozannouval&amp;hide_border=true&amp;background=F8F9FA&amp;ring=4285F4&amp;fire=EA4335&amp;currStreakNum=202124&amp;sideNums=202124&amp;currStreakLabel=1967D2&amp;sideLabels=5F6368&amp;dates=5F6368&quot; /&gt;
-&lt;/picture&gt;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rozannouval&hide_border=true&background=161B22&ring=8AB4F8&fire=F28B82&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=8AB4F8&sideLabels=8B949E&dates=8B949E" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rozannouval&hide_border=true&background=F8F9FA&ring=4285F4&fire=EA4335&currStreakNum=202124&sideNums=202124&currStreakLabel=1967D2&sideLabels=5F6368&dates=5F6368" />
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=rozannouval&hide_border=true&background=F8F9FA&ring=4285F4&fire=EA4335&currStreakNum=202124&sideNums=202124&currStreakLabel=1967D2&sideLabels=5F6368&dates=5F6368" />
+</picture>
 
 <br/><br/>
 
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&amp;bg_color=161B22&amp;color=8B949E&amp;line=8AB4F8&amp;point=81C995&amp;area=true&amp;area_color=4285F4&amp;hide_border=true&quot; /&gt;
-  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&amp;bg_color=F8F9FA&amp;color=5F6368&amp;line=4285F4&amp;point=34A853&amp;area=true&amp;area_color=E8F0FE&amp;hide_border=true&quot; /&gt;
-  &lt;img alt=&quot;Contribution Activity Graph&quot; src=&quot;https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&amp;bg_color=F8F9FA&amp;color=5F6368&amp;line=4285F4&amp;point=34A853&amp;area=true&amp;area_color=E8F0FE&amp;hide_border=true&quot; width=&quot;100%&quot; /&gt;
-&lt;/picture&gt;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&bg_color=161B22&color=8B949E&line=8AB4F8&point=81C995&area=true&area_color=4285F4&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&bg_color=F8F9FA&color=5F6368&line=4285F4&point=34A853&area=true&area_color=E8F0FE&hide_border=true" />
+  <img alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&bg_color=F8F9FA&color=5F6368&line=4285F4&point=34A853&area=true&area_color=E8F0FE&hide_border=true" width="100%" />
+</picture>
 
-&lt;/div&gt;
+</div>
 
-&lt;/details&gt;
+</details>
 
 <br/>
 
-&lt;div align=&quot;center&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/footer-dark.svg&quot; /&gt;
-  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/footer-light.svg&quot; /&gt;
-  &lt;img alt=&quot;Rozan Nouval&quot; src=&quot;./assets/footer-light.svg&quot; width=&quot;100%&quot; /&gt;
-&lt;/picture&gt;
-&lt;/div&gt;
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Rozan Nouval" src="./assets/footer-light.svg" width="100%" />
+</picture>
+</div>

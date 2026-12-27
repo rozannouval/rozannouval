@@ -1,0 +1,162 @@
+<svg width="900" height="304" viewBox="0 0 900 304" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rozan Nouval — Full Stack Developer">
+  <defs>
+    <pattern id="dotGrid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#DADCE0" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="googleBar-light" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="33%" stop-color="#EA4335"/>
+      <stop offset="66%" stop-color="#FBBC04"/>
+      <stop offset="100%" stop-color="#34A853"/>
+    </linearGradient>
+    <linearGradient id="ambientGlow-light" x1="0" y1="0" x2="900" y2="304" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#34A853" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#FBBC04" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    @keyframes dotWave {
+      0%, 100% { transform: translateY(0px); opacity: 0.9; }
+      40% { transform: translateY(-4.5px); opacity: 1; }
+      70% { transform: translateY(0px); opacity: 0.9; }
+    }
+    .d1 { animation: dotWave 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite 0.0s; }
+    .d2 { animation: dotWave 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite 0.16s; }
+    .d3 { animation: dotWave 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite 0.32s; }
+    .d4 { animation: dotWave 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite 0.48s; }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.75; }
+      70% { transform: scale(1.9); opacity: 0; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+    .live-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+
+    @keyframes flowDown {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    .flow-line {
+      stroke-dasharray: 4 4;
+      animation: flowDown 1.3s linear infinite;
+    }
+
+    @keyframes nodeFloat1 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    @keyframes nodeFloat2 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    @keyframes nodeFloat3 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    .n1 { animation: nodeFloat1 4.2s ease-in-out infinite 0s; }
+    .n2 { animation: nodeFloat2 4.2s ease-in-out infinite 0.7s; }
+    .n3 { animation: nodeFloat3 4.2s ease-in-out infinite 1.4s; }
+
+    @keyframes barShimmer {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    .accent-bar { animation: barShimmer 3.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Main Material 3 Hero Container -->
+  <rect x="2" y="2" width="896" height="300" rx="24" fill="#FFFFFF" stroke="#E0E3E7" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="300" rx="24" fill="url(#ambientGlow-light)"/>
+  <rect x="16" y="16" width="868" height="272" rx="18" fill="url(#dotGrid-light)" opacity="0.55"/>
+
+  <!-- Top Left: Google 4-Dot Kinetic Indicator + Availability Pill -->
+  <g>
+    <circle class="d1" cx="48" cy="48" r="5" fill="#4285F4"/>
+    <circle class="d2" cx="64" cy="48" r="5" fill="#EA4335"/>
+    <circle class="d3" cx="80" cy="48" r="5" fill="#FBBC04"/>
+    <circle class="d4" cx="96" cy="48" r="5" fill="#34A853"/>
+  </g>
+
+  <g transform="translate(116, 35)">
+    <rect width="268" height="26" rx="13" fill="#E6F4EA" stroke="#34A853" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="14" cy="13" r="4" fill="#34A853"/>
+    <circle class="live-ring" cx="14" cy="13" r="4" fill="#34A853"/>
+    <text x="26" y="16.5" class="sans" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#137333">OPEN TO COLLABORATION · ID</text>
+  </g>
+
+  <!-- Left Identity Typography -->
+  <text x="42" y="120" class="sans" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#202124">Rozan Nouval</text>
+  <text x="42" y="152" class="sans" font-size="19" font-weight="600" letter-spacing="-0.2" fill="#4285F4">Full Stack Developer</text>
+  <text x="42" y="182" class="sans" font-size="14" font-weight="400" fill="#5F6368">Crafting scalable web experiences — from pixel to production.</text>
+
+  <!-- Google 4-Color Accent Rule -->
+  <rect class="accent-bar" x="42" y="202" width="240" height="4" rx="2" fill="url(#googleBar-light)"/>
+
+  <!-- Bottom Focus Chips -->
+  <g transform="translate(42, 228)">
+    <rect x="0" y="0" width="136" height="32" rx="16" fill="#F8F9FA" stroke="#E0E3E7" stroke-width="1"/>
+    <circle cx="16" cy="16" r="3.5" fill="#4285F4"/>
+    <text x="28" y="20" class="sans" font-size="11.5" font-weight="600" fill="#3C4043">Developer Tooling</text>
+
+    <rect x="146" y="0" width="122" height="32" rx="16" fill="#F8F9FA" stroke="#E0E3E7" stroke-width="1"/>
+    <circle cx="162" cy="16" r="3.5" fill="#EA4335"/>
+    <text x="174" y="20" class="sans" font-size="11.5" font-weight="600" fill="#3C4043">System Design</text>
+
+    <rect x="278" y="0" width="144" height="32" rx="16" fill="#F8F9FA" stroke="#E0E3E7" stroke-width="1"/>
+    <circle cx="294" cy="16" r="3.5" fill="#34A853"/>
+    <text x="306" y="20" class="sans" font-size="11.5" font-weight="600" fill="#3C4043">Clean Architecture</text>
+  </g>
+
+  <!-- Right Panel: Animated Full-Stack Architecture Pipeline -->
+  <g transform="translate(504, 30)">
+    <rect width="360" height="244" rx="18" fill="#F8F9FA" stroke="#E0E3E7" stroke-width="1.2"/>
+
+    <!-- Panel Header -->
+    <text x="18" y="28" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#5F6368">FULL-STACK PIPELINE</text>
+    <rect x="284" y="14" width="58" height="20" rx="10" fill="#E8F0FE"/>
+    <text x="313" y="27.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#1967D2">ACTIVE</text>
+
+    <!-- Connector Lines (animated data packets) -->
+    <line class="flow-line" x1="180" y1="90" x2="180" y2="112" stroke="#4285F4" stroke-width="2" stroke-linecap="round"/>
+    <line class="flow-line" x1="180" y1="158" x2="180" y2="180" stroke="#34A853" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Layer 1: Client UI -->
+    <g class="n1">
+      <rect x="18" y="44" width="324" height="46" rx="12" fill="#FFFFFF" stroke="#E0E3E7" stroke-width="1"/>
+      <rect x="28" y="54" width="26" height="26" rx="8" fill="#E8F0FE"/>
+      <circle cx="41" cy="67" r="4.5" fill="#4285F4"/>
+      <text x="64" y="65" class="sans" font-size="12.5" font-weight="700" fill="#202124">Client Interface</text>
+      <text x="64" y="80" class="mono" font-size="10" fill="#5F6368">React · Next.js · Tailwind CSS</text>
+      <text x="328" y="71" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#4285F4">UI</text>
+    </g>
+
+    <!-- Layer 2: Backend Services -->
+    <g class="n2">
+      <rect x="18" y="112" width="324" height="46" rx="12" fill="#FFFFFF" stroke="#E0E3E7" stroke-width="1"/>
+      <rect x="28" y="122" width="26" height="26" rx="8" fill="#E6F4EA"/>
+      <circle cx="41" cy="135" r="4.5" fill="#34A853"/>
+      <text x="64" y="133" class="sans" font-size="12.5" font-weight="700" fill="#202124">API &amp; Services</text>
+      <text x="64" y="148" class="mono" font-size="10" fill="#5F6368">Node.js · Express.js · REST API</text>
+      <text x="328" y="139" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#34A853">API</text>
+    </g>
+
+    <!-- Layer 3: Type-Safe Core -->
+    <g class="n3">
+      <rect x="18" y="180" width="324" height="46" rx="12" fill="#FFFFFF" stroke="#E0E3E7" stroke-width="1"/>
+      <rect x="28" y="190" width="26" height="26" rx="8" fill="#FEF7E0"/>
+      <circle cx="41" cy="203" r="4.5" fill="#FBBC04"/>
+      <text x="64" y="201" class="sans" font-size="12.5" font-weight="700" fill="#202124">Core &amp; Delivery</text>
+      <text x="64" y="216" class="mono" font-size="10" fill="#5F6368">TypeScript · Git · Figma · Postman</text>
+      <text x="328" y="207" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#B06000">OPS</text>
+    </g>
+  </g>
+</svg>
