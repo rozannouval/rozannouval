@@ -1,149 +1,145 @@
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=120&section=header&text=&fontSize=0" width="100%"/>
-
-<br/>
-
-# Rozan Nouval
-
-**Full Stack Developer**
-
-*Crafting scalable web experiences — from pixel to production.*
+&lt;!-- Adaptive Google Material 3 Animated Hero (Light &amp; Dark Mode) --&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/hero-dark.svg&quot; /&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/hero-light.svg&quot; /&gt;
+  &lt;img alt=&quot;Rozan Nouval — Full Stack Developer&quot; src=&quot;./assets/hero-light.svg&quot; width=&quot;100%&quot; /&gt;
+&lt;/picture&gt;
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Crimson+Pro&weight=400&size=20&pause=2000&color=4A90D9&background=FFFFFF00&center=true&vCenter=true&width=600&lines=Building+products+people+love+to+use.;Clean+architecture.+Clear+purpose.;JavaScript+%E2%80%94+TypeScript+%E2%80%94+Node.js;React+%2F+Next.js+%E2%80%94+Full+Stack)](https://git.io/typing-svg)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=rozannouval&color=4A90D9&style=flat-square&label=Profile+Views)
-&nbsp;&nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/rozannouval?color=4A90D9&logo=github&style=flat-square&label=Followers)](https://github.com/rozannouval)
-
-</div>
-
----
-
-<br/>
-
-## About Me
-
-I'm a **Full Stack Developer** based in Indonesia, focused on building performant and maintainable web applications. I operate across the full stack — from architecting backend services to crafting precise, responsive UIs.
-
-I believe great software is the result of clear thinking, disciplined engineering, and genuine attention to the people who use it.
-
-```
-Currently    →  Building full stack web applications
-Interests    →  Developer tooling, system design, clean architecture
-Available    →  Open to collaboration & freelance projects
-```
-
-<br/>
-
----
-
-## Technology Stack
-
-<div align="center">
-
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=ffffff)
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=ffffff)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=ffffff)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=fastapi&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-</div>
-
-<br/>
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=rozannouval&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true&title_color=1a1a2e&icon_color=4A90D9&text_color=333333"/>
+[Portfolio](https://www.google.com/search?q=https%3A%2F%2Frozannouval.dev)
 &nbsp;
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&layout=compact&theme=default&hide_border=true&title_color=1a1a2e&text_color=333333"/>
+[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Frozannouval)
+&nbsp;
+[](mailto:rozannouval@gmail.com)
+&nbsp;
+[Followers](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval)
 
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=rozannouval&theme=default&hide_border=true&dates=888888&ring=4A90D9&fire=4A90D9&currStreakLabel=1a1a2e&sideLabels=1a1a2e)](https://git.io/streak-stats)
-
-</div>
+&lt;/div&gt;
 
 <br/>
 
----
+### About
 
-## Contribution Activity
+I'm a **Full Stack Developer** based in Indonesia, focused on building performant and maintainable web applications — from architecting backend services to crafting precise, responsive interfaces. I believe great software comes from clear thinking, disciplined engineering, and genuine attention to the people who use it.
 
-<div align="center">
-
-[![Rozan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&bg_color=ffffff&color=1a1a2e&line=4A90D9&point=1a1a2e&area=true&area_color=4A90D920&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
+| Focus | Details |
+| :--- | :--- |
+| **Currently** | Building full stack web applications |
+| **Interests** | Developer tooling, system design, clean architecture |
+| **Availability** | Open to collaboration & freelance projects |
 
 <br/>
 
----
+### Technology Stack
 
-## Engineering Principles
+&lt;div align=&quot;center&quot;&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/bento-stack-dark.svg&quot; /&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/bento-stack-light.svg&quot; /&gt;
+  &lt;img alt=&quot;Technology Stack Bento Grid&quot; src=&quot;./assets/bento-stack-light.svg&quot; width=&quot;100%&quot; /&gt;
+&lt;/picture&gt;
+&lt;/div&gt;
 
-> I approach every project with the same discipline — understand the problem deeply before writing a single line of code.
+<br/>
+
+### Interactive Board — Endorse & Sign the Guestbook
+
+> Click any action below to open a pre-filled GitHub Issue and submit it. A GitHub Action automatically updates this README in seconds.
+
+&lt;div align=&quot;center&quot;&gt;
+
+[Endorse Frontend](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval%2Frozannouval%2Fissues%2Fnew%3Ftitle%3Dendorse%3Afrontend%26body%3DJust%2Bclick%2B%2522Submit%2Bnew%2Bissue%2522%2Bto%2Bendorse%2BFrontend%2BEngineering%21)
+&nbsp;
+[Endorse Backend](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval%2Frozannouval%2Fissues%2Fnew%3Ftitle%3Dendorse%3Abackend%26body%3DJust%2Bclick%2B%2522Submit%2Bnew%2Bissue%2522%2Bto%2Bendorse%2BBackend%2BEngineering%21)
+&nbsp;
+[Endorse Architecture](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval%2Frozannouval%2Fissues%2Fnew%3Ftitle%3Dendorse%3Aarchitecture%26body%3DJust%2Bclick%2B%2522Submit%2Bnew%2Bissue%2522%2Bto%2Bendorse%2BSystem%2BDesign%21)
+&nbsp;
+[Sign Guestbook](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval%2Frozannouval%2Fissues%2Fnew%3Ftitle%3Dguestbook%3AHello%2BRozan%21%26body%3DReplace%2Bthe%2Btitle%2Bafter%2B%2522guestbook%3A%2522%2Bwith%2Byour%2Bshort%2Bmessage%2B%28max%2B80%2Bchars%29%2Band%2Bsubmit%21)
+
+&lt;/div&gt;
+
+&lt;!-- ENDORSEMENTS:START --&gt;
+&lt;div align=&quot;center&quot;&gt;
+
+| Skill Area | Community Endorsements |
+| :--- | :---: |
+| **Frontend Engineering** (React, Next.js, Tailwind) | `0` |
+| **Backend & APIs** (Node.js, Express, REST) | `0` |
+| **System Design & Clean Architecture** | `0` |
+
+&lt;/div&gt;
+&lt;!-- ENDORSEMENTS:END --&gt;
+
+&lt;!-- GUESTBOOK:START --&gt;
+| Visitor | Message | Date |
+| :--- | :--- | :--- |
+| [@rozannouval](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frozannouval) | Welcome! Click **Sign Guestbook** above to leave your mark. | 2026-12-28 |
+&lt;!-- GUESTBOOK:END --&gt;
+
+<br/>
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;Engineering Principles&lt;/strong&gt; — Click to expand&lt;/summary&gt;
+<br/>
+
+> *I approach every project with the same discipline — understand the problem deeply before writing a single line of code.*
 
 | Principle | Practice |
-|---|---|
+| :--- | :--- |
 | **Clarity over cleverness** | Code should communicate intent, not demonstrate complexity |
 | **Design before implementation** | Architecture decisions made upfront save weeks of refactoring |
 | **Own the full lifecycle** | From API contracts to UI states — the full picture matters |
 | **Iterate with intent** | Ship early, gather signal, improve continuously |
 
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;GitHub Telemetry &amp;amp; Contribution Activity&lt;/strong&gt; — Click to expand&lt;/summary&gt;
 <br/>
 
----
+&lt;div align=&quot;center&quot;&gt;
 
-## Let's Connect
-
-<div align="center">
-
-I'm always open to discussing interesting projects, technical challenges, or new opportunities.
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rozannouval)
-&nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-1a1a2e?style=for-the-badge&logo=firefox&logoColor=white)](https://rozannouval.dev)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rozannouval@gmail.com)
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api?username=rozannouval&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;hide_border=true&amp;bg_color=161B22&amp;title_color=8AB4F8&amp;icon_color=81C995&amp;text_color=C9D1D9&quot; /&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api?username=rozannouval&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;hide_border=true&amp;bg_color=F8F9FA&amp;title_color=1967D2&amp;icon_color=34A853&amp;text_color=3C4043&quot; /&gt;
+  &lt;img height=&quot;170&quot; alt=&quot;Rozan Nouval GitHub Stats&quot; src=&quot;https://github-readme-stats.vercel.app/api?username=rozannouval&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;hide_border=true&amp;bg_color=F8F9FA&amp;title_color=1967D2&amp;icon_color=34A853&amp;text_color=3C4043&quot; /&gt;
+&lt;/picture&gt;
+&amp;nbsp;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&amp;layout=compact&amp;hide_border=true&amp;bg_color=161B22&amp;title_color=8AB4F8&amp;text_color=C9D1D9&quot; /&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&amp;layout=compact&amp;hide_border=true&amp;bg_color=F8F9FA&amp;title_color=1967D2&amp;text_color=3C4043&quot; /&gt;
+  &lt;img height=&quot;170&quot; alt=&quot;Top Languages&quot; src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=rozannouval&amp;layout=compact&amp;hide_border=true&amp;bg_color=F8F9FA&amp;title_color=1967D2&amp;text_color=3C4043&quot; /&gt;
+&lt;/picture&gt;
 
 <br/>
 
-</div>
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://streak-stats.demolab.com?user=rozannouval&amp;hide_border=true&amp;background=161B22&amp;ring=8AB4F8&amp;fire=F28B82&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=8AB4F8&amp;sideLabels=8B949E&amp;dates=8B949E&quot; /&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://streak-stats.demolab.com?user=rozannouval&amp;hide_border=true&amp;background=F8F9FA&amp;ring=4285F4&amp;fire=EA4335&amp;currStreakNum=202124&amp;sideNums=202124&amp;currStreakLabel=1967D2&amp;sideLabels=5F6368&amp;dates=5F6368&quot; /&gt;
+  &lt;img alt=&quot;GitHub Streak&quot; src=&quot;https://streak-stats.demolab.com?user=rozannouval&amp;hide_border=true&amp;background=F8F9FA&amp;ring=4285F4&amp;fire=EA4335&amp;currStreakNum=202124&amp;sideNums=202124&amp;currStreakLabel=1967D2&amp;sideLabels=5F6368&amp;dates=5F6368&quot; /&gt;
+&lt;/picture&gt;
 
----
+<br/><br/>
 
-<div align="center">
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&amp;bg_color=161B22&amp;color=8B949E&amp;line=8AB4F8&amp;point=81C995&amp;area=true&amp;area_color=4285F4&amp;hide_border=true&quot; /&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&amp;bg_color=F8F9FA&amp;color=5F6368&amp;line=4285F4&amp;point=34A853&amp;area=true&amp;area_color=E8F0FE&amp;hide_border=true&quot; /&gt;
+  &lt;img alt=&quot;Contribution Activity Graph&quot; src=&quot;https://github-readme-activity-graph.vercel.app/graph?username=rozannouval&amp;bg_color=F8F9FA&amp;color=5F6368&amp;line=4285F4&amp;point=34A853&amp;area=true&amp;area_color=E8F0FE&amp;hide_border=true&quot; width=&quot;100%&quot; /&gt;
+&lt;/picture&gt;
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,100:1a1a2e&height=100&section=footer" width="100%"/>
+&lt;/div&gt;
 
-</div>
+&lt;/details&gt;
+
+<br/>
+
+&lt;div align=&quot;center&quot;&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/footer-dark.svg&quot; /&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/footer-light.svg&quot; /&gt;
+  &lt;img alt=&quot;Rozan Nouval&quot; src=&quot;./assets/footer-light.svg&quot; width=&quot;100%&quot; /&gt;
+&lt;/picture&gt;
+&lt;/div&gt;
